@@ -1,0 +1,12 @@
+on: { push: { branches: [upload] } }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat part_* > DESCARTE_Setup.exe
+          echo "f6a54cce293a1af80df179f7afb8b4fd6d2891a8be1c17bc9ccbd4c501766049  DESCARTE_Setup.exe" | sha256sum -c
+          gh release create v0.3.0 DESCARTE_Setup.exe --target main --title "DESCARTE 0.3.0" --notes "Descargá DESCARTE_Setup.exe y abrilo: se instala solo. Nuevo: Crossed Wires (X), Last Words, Defect Report, traba (G), casino compartido, personajes y golpes más naturales, público en las pruebas y nuevo look. Todos los que jueguen juntos necesitan esta misma versión: la 0.2.0 no sirve. SHA-256: f6a54cce293a1af80df179f7afb8b4fd6d2891a8be1c17bc9ccbd4c501766049"
+        env: { GH_TOKEN: "${{ github.token }}" }
