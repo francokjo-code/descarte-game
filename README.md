@@ -9,11 +9,10 @@ Si Windows avisa que no conoce el programa: "Más información" → "Ejecutar de
 
 ## Jugar con amigos
 
-1. Todos instalan [Tailscale](https://tailscale.com/download) e inician sesión. El anfitrión comparte su PC desde la consola de Tailscale ("Share").
-2. Anfitrión: **HOST GAME** → **COPY MY IP** → **START HOSTING**.
-3. Los demás: **JOIN GAME**, pegan la IP `100.x.x.x` → **CONNECT**.
+1. Anfitrión: **HOST GAME**. Arriba a la izquierda aparece el **ROOM CODE** (también queda copiado): pasáselo a tus amigos.
+2. Los demás: **JOIN GAME**, escriben el código → **CONNECT**.
 
-Todos tienen que tener la misma versión del juego.
+No hay que instalar nada más. Todos tienen que tener la misma versión del juego.
 
 ## Créditos
 
